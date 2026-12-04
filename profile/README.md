@@ -15,7 +15,7 @@ and switch between different environment you need via the command line.
 - simple **plugin system** to add support for your runtime of choice
 - **automatically switches** runtime versions as you traverse your project
 - support for existing config files `.node-version`, `.nvmrc`, `.sdkmanrc` for easy migration
-- shell completion available for common shells (Bash, ZSH, Powershell, Clink)
+- shell completion available for common shells (Bash, ZSH, Fish, Powershell, Clink)
   
 ## Getting Started
 To get started with `vfox`, visit the [official documentation](https://vfox.dev/guides/quick-start.html) for installation instructions and usage details.
